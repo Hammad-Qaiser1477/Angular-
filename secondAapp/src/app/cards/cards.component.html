@@ -1,0 +1,25 @@
+<div class="container">
+  <div class="row">
+    <h1 class="text-center">Flowers</h1>
+
+    <div class="container mt-5">
+      <form class="form-inline d-flex">
+        <input class="form-control search-bar mr-2"
+               type="search"
+               placeholder="Search"
+               aria-label="Search"
+               [(ngModel)]="searchtext"
+               [ngModelOptions]="{standalone: true}">
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+
+    <div class="col-md-4 mt-5" *ngFor="let c of cards | search: searchtext">
+      <div class="card">
+        <img src="{{ c.profile }}" alt="Card 1 Image" class="card-image" width="80px" height="200px">
+        <h3>{{ c.title }}</h3>
+        <p>{{ c.desc }}</p>
+      </div>
+    </div>
+  </div>
+</div>

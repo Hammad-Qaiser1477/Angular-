@@ -1,0 +1,30 @@
+<!-- <div class="container">
+  <div class="row">
+    <div class="col-md-12">
+      <h1>printing array viua loops</h1>
+      <pre class="text-info display-4"
+        *ngFor="let u of user">User Name is {{ u }}
+      </pre>
+    </div>
+  </div>
+</div> -->
+<table class="table">
+  <thead>
+    <tr>
+      <th scope="col">#</th>
+      <th scope="col">Name</th>
+      <th scope="col">Age</th>
+      <th scope="col">profile</th>
+    </tr>
+  </thead>
+  <tbody>
+  <tr *ngFor="let u of users">
+    <th>{{ u.id }}</th>
+    <th>{{ u.name }}</th>
+    <th>{{ u.age }}</th>
+    <th><img src="{{ u.profile }}" alt="" width="80px" height="80px"></th>
+
+  </tr>
+  </tbody>
+</table>
+

@@ -1,0 +1,35 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "json-server",
+      "author": "typicode"
+    }
+  ],
+  "user": [
+    {
+      "fullname": "Hafiz Hammad",
+      "email": "hammadqaiser167@gmail.com",
+      "mobile": "7988888888",
+      "age": "56",
+      "id": 2
+    },
+    {
+      "fullname": "Ebad Qaiser",
+      "email": "ebad@gmail.com",
+      "mobile": "5248944981",
+      "age": "26",
+      "id": 3
+    }
+  ],
+  "comments": [
+    {
+      "id": 1,
+      "body": "some comment",
+      "postId": 1
+    }
+  ],
+  "profile": {
+    "name": "typicode"
+  }
+}

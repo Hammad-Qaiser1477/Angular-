@@ -1,0 +1,23 @@
+
+    <button (click)="msg()">button</button>
+
+<br><br>
+<h3>Keyup Event</h3>
+<input type="text" #txt1 class="form-control" (keyup)="keyup_event(txt1.value)">
+<br><br>
+<h3>Keydown Event</h3>
+<input type="text" #txt2 class="form-control" (keyup)="keydown_event(txt2.value)">
+<br><br>
+<h3 (mouseover)="over()">Mouseover Event</h3>
+<br><br><br>
+<h3>Display The Value</h3>
+<input type="text" #txt4 class="form-control" (keyup)="getdata(txt4.value)">
+<p>You Enter : {{ name }}</p>
+
+<br><br><br>
+<h3>Show The Value</h3>
+<input type="text" #txt22 class="form-control" >
+<button (click)="getname(txt22.value)">Submit</button>
+<p>You submitted : {{submittedvalue }}</p>
+
+
